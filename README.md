@@ -10,7 +10,7 @@ No Claude com o conector da InHouse ativo, peça: “Prepare a instalação de `
 2. Peça a outra pessoa, com acesso de aprovação, para decidir. O solicitante não pode decidir a própria despesa; uma recusa exige motivo.
 3. Confira o status com a conta do solicitante. No Claude, as ferramentas deste app só consultam despesas; decisões e cancelamentos são feitos no app.
 
-A versão 1.0.0 não oferece campos de configuração na instalação pelo catálogo. Para mudar os grupos de aprovação, solicite uma [alteração no app instalado](https://inhouse.technology/cloud/docs/build-an-app) e revise tanto o acesso na interface quanto o acesso da ferramenta MCP de pendências.
+O app não oferece campos de configuração na instalação pelo catálogo. Para mudar os grupos de aprovação, solicite uma [alteração no app instalado](https://inhouse.technology/cloud/docs/build-an-app) e revise tanto o acesso na interface quanto o acesso da ferramenta MCP de pendências.
 
 ## Rules
 

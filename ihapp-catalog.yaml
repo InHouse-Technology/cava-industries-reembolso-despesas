@@ -10,9 +10,9 @@ categories:
   - aprovacoes
 license: MIT
 origin:
-  repository: https://github.com/In-House-Technology/cava-industries-reembolso-despesas.git
+  repository: https://github.com/InHouse-Technology/cava-industries-reembolso-despesas.git
   tag_prefix: v
-version: 1.0.0
+version: 1.0.1
 requires:
   spec_version: 1
   starter: fastapi-react
@@ -45,6 +45,16 @@ permissions:
   egress: []
 config: []
 releases:
+  - version: 1.0.1
+    date: '2026-12-01'
+    summary: A origem pública passa para a organização InHouse-Technology no GitHub.
+    changes:
+      - type: changed
+        text: origin.repository aponta para https://github.com/InHouse-Technology/cava-industries-reembolso-despesas.git; o endereço antigo redireciona.
+    breaking: false
+    migrations: []
+    permissions_changed: false
+    upgrade_notes: Atualização compatível, sem mudança de código, permissões, migrações ou configuração.
   - version: 1.0.0
     date: '2026-11-10'
     summary: Primeira versão publicada no catálogo.
